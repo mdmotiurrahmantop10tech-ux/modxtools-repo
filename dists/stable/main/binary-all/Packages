@@ -1,0 +1,16 @@
+Package: modxtools
+Version: 1.0.7
+Architecture: all
+Maintainer: ModXStore <modxtools@example.com>
+Depends: python, openjdk-17
+Filename: pool/main/modxtools_1.0.7_all.deb
+Size: 574880
+MD5sum: e15949a94a047cbcf63927a53ed288fe
+SHA1: 115d3190bc0eaae4cab0918d30928816d8e5e63c
+SHA256: 1d9f009a72917cd4a43b38a7abfc563e988f9acd719e59668b9b3d2ceceb9079
+Section: utils
+Priority: optional
+Description: ModXStore Injector - Android APK automation tool
+ New ModXStore Injector with customizable DEX hooks,
+ assets, instructions and automated APK processing.
+
